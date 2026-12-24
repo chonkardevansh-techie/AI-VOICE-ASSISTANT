@@ -1,0 +1,5 @@
+streamlit
+google-genai
+SpeechRecognition
+edge-tts
+python-dotenv
