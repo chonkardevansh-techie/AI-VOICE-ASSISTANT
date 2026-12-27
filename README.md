@@ -4,10 +4,6 @@
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![AI](https://img.shields.io/badge/AI-Powered-8E75B2?style=for-the-badge)
-![Voice](https://img.shields.io/badge/Voice-Assistant-00A896?style=for-the-badge)
-![Dashboard](https://img.shields.io/badge/Dynamic-Dashboard-FF4B4B?style=for-the-badge)
 
 **An intelligent AI voice assistant that brings natural conversations, voice interaction and a dynamic dashboard together in one application.**
 
@@ -50,14 +46,6 @@ flowchart TD
     V --> O([Spoken Response])
     C --> D[Dynamic Dashboard]
 ```
-
-## 🖥️ Application Preview
-
-Add your actual application screenshot here:
-
-![AURA Dashboard](assets/dashboard.png)
-
-*Replace `assets/dashboard.png` with a screenshot from your project.*
 
 ## 🛠️ Technology Stack
 
